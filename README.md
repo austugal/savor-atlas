@@ -1,3 +1,5 @@
+![Savor Atlas: interactive cooking, recipe discovery and practical kitchen tools. Portfolio showcase with a live website.](assets/savor-atlas-banner.svg)
+
 # Savor Atlas
 
 An interactive cooking website by Tiago Fitas.
